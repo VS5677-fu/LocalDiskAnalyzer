@@ -20,3 +20,6 @@ user_rules.json
 
 # 手工备份
 *.bak-*
+
+# 打包好的分发包（上传到 Release，不入库）
+release/
