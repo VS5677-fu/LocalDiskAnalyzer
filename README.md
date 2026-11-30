@@ -74,7 +74,7 @@
 ### 方式二：从源码运行
 
 ```bat
-git clone <本仓库地址>
+git clone https://github.com/VS5677-fu/LocalDiskAnalyzer.git
 cd LocalDiskAnalyzer
 
 py -3.11 -m venv .venv
