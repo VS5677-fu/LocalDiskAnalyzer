@@ -1,0 +1,448 @@
+{
+  "patch_version": "2026.10.2",
+  "note": "第二轮有依据的规则扩充。每一条的 evidence 都记录了 2026-10-26 在 C:\\Users\\<用户名> 实测到的目录结构或占用（MB），不含任何猜测路径。仅少数叶子是标准缓存目录的路径被判为可清理，其余一律受保护或待验证（默认受保护）。",
+  "software": [
+    {
+      "software_id": "cdpr_games",
+      "name_zh": "CD Projekt Red 游戏（用户级安装）",
+      "name_en": "CD Projekt Red Games",
+      "vendor": "CD Projekt Red",
+      "publisher": "CD Projekt Red",
+      "category": "游戏",
+      "package_ids": "",
+      "confidence": 80,
+      "note": "GOG/启动器安装的《巫师》《赛博朋克2077》等用户级安装目录",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Programs\\CD Projekt Red",
+          "kind": "install",
+          "safety": "protected_readonly",
+          "label": "游戏与启动器安装目录",
+          "evidence": "实测本机占 1046.2 MB，位于 %LOCALAPPDATA%\\Programs\\CD Projekt Red；属程序安装文件，仅识别身份，不参与清理",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "user_programs_install",
+      "name_zh": "用户级程序安装目录（%LOCALAPPDATA%\\Programs）",
+      "name_en": "Per-user Programs",
+      "vendor": "",
+      "publisher": "",
+      "category": "其他",
+      "package_ids": "",
+      "confidence": 85,
+      "note": "Windows 约定：免管理员的安装程序默认装到这里",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Programs",
+          "kind": "install",
+          "safety": "protected_readonly",
+          "label": "用户级安装目录",
+          "evidence": "实测本机占 1048.9 MB（其中 CD Projekt Red 1046.2 MB、Common 2.7 MB）。用户级安装根目录，一律只读保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "tencent_wechat_data",
+      "name_zh": "微信（腾讯 WeChat 4.x）客户端数据",
+      "name_en": "Tencent WeChat",
+      "vendor": "Tencent",
+      "publisher": "Tencent Technology (Shenzhen) Company Limited",
+      "category": "通信社交",
+      "package_ids": "",
+      "confidence": 85,
+      "note": "含聊天记录、登录态与配置，必须保护",
+      "paths": [
+        {
+          "path": "%APPDATA%\\Tencent\\xwechat",
+          "kind": "chat_data",
+          "safety": "protected_readonly",
+          "label": "聊天与登录数据",
+          "evidence": "实测本机 %APPDATA%\\Tencent\\xwechat 存在 All Users、config、login、log、crashinfo、net 等子项，属聊天记录与账号数据",
+          "verified": true
+        },
+        {
+          "path": "%APPDATA%\\Tencent",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "腾讯客户端用户数据根目录",
+          "evidence": "实测本机占 1151.7 MB，主要为微信（xwechat）数据。QQ 浏览器子目录另有专门规则；聊天/登录/配置数据一律只读保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "qqex_browser",
+      "name_zh": "QQ 内置浏览器（QQEX，Chromium/CEF）",
+      "name_en": "Tencent QQEX (CEF)",
+      "vendor": "Tencent",
+      "publisher": "Tencent Technology (Shenzhen) Company Limited",
+      "category": "浏览器",
+      "package_ids": "",
+      "confidence": 75,
+      "note": "QQ 打开网页/小程序所用的内嵌浏览器容器",
+      "paths": [
+        {
+          "path": "%APPDATA%\\QQEX",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "浏览器用户数据（登录态/小程序）",
+          "evidence": "实测本机合计 737.9 MB，其中 users 570.3 MB、Partitions 59.6 MB、miniapp 35.6 MB、Features 15.3 MB、IndexedDB 1.9 MB 为用户数据（登录态、本地存储、小程序数据），必须保护",
+          "verified": true
+        },
+        {
+          "path": "%APPDATA%\\QQEX\\Cache",
+          "kind": "cache",
+          "safety": "cache_removable",
+          "label": "浏览器磁盘缓存",
+          "evidence": "实测该目录为 Chromium/CEF 标准磁盘缓存（同级存在 Code Cache、GPUCache、blob_storage、bookmarks），占 29.5 MB，浏览器会自行重建",
+          "verified": true
+        },
+        {
+          "path": "%APPDATA%\\QQEX\\Code Cache",
+          "kind": "cache",
+          "safety": "cache_removable",
+          "label": "JavaScript 代码缓存",
+          "evidence": "CEF 标准 Code Cache 目录，实测本机占 4.0 MB，属可再生产物",
+          "verified": true
+        },
+        {
+          "path": "%APPDATA%\\QQEX\\GPUCache",
+          "kind": "cache",
+          "safety": "cache_removable",
+          "label": "GPU 着色器缓存",
+          "evidence": "CEF 标准 GPUCache 目录，实测本机占 0.5 MB，属可再生产物",
+          "verified": true
+        },
+        {
+          "path": "%APPDATA%\\QQEX\\DawnWebGPUCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "WebGPU 缓存（待验证）",
+          "evidence": "实测存在该目录（0.5 MB），属 WebGPU 着色器缓存，但未确认删除后是否影响内嵌浏览器的显示，故标为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "software_id": "nvidia_driver_cache",
+      "name_zh": "NVIDIA 显卡驱动着色器缓存",
+      "name_en": "NVIDIA Driver Shader Cache",
+      "vendor": "NVIDIA",
+      "publisher": "NVIDIA Corporation",
+      "category": "驱动组件",
+      "package_ids": "",
+      "confidence": 85,
+      "note": "驱动运行时自动重建，删除后首次运行游戏可能短暂卡顿",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\NVIDIA\\DXCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "DirectX 着色器缓存（待验证）",
+          "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\DXCache（21.0 MB）；这是 NVIDIA 驱动的 D3D 着色器缓存，驱动运行时会自动重建，但叶子名不在本项目的缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护",
+          "verified": false
+        },
+        {
+          "path": "%LOCALAPPDATA%\\NVIDIA\\GLCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "OpenGL 着色器缓存（待验证）",
+          "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\GLCache（31.5 MB）；OpenGL 着色器缓存，驱动会自动重建，但叶子名不在缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护",
+          "verified": false
+        },
+        {
+          "path": "%LOCALAPPDATA%\\NVIDIA\\D3DSCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "D3D 着色器缓存（待验证）",
+          "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\D3DSCache（0.4 MB）；D3D 着色器缓存，驱动会自动重建，但叶子名不在缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "software_id": "nvidia_app_data",
+      "name_zh": "NVIDIA app / GeForce Overlay 运行数据",
+      "name_en": "NVIDIA app",
+      "vendor": "NVIDIA",
+      "publisher": "NVIDIA Corporation",
+      "category": "驱动组件",
+      "package_ids": "",
+      "confidence": 80,
+      "note": "含驱动组件与覆盖层数据，非缓存",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\NVIDIA Corporation",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "NVIDIA app 与覆盖层数据",
+          "evidence": "实测本机占 296.0 MB（NVIDIA app 151.5 MB、NVIDIA Overlay 144.2 MB、FrameViewSDK 0.2 MB），含驱动组件与录制覆盖层数据，识别身份但只读保护",
+          "verified": true
+        },
+        {
+          "path": "%LOCALAPPDATA%\\NVIDIA Corporation\\NVIDIA app\\CefCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "NVIDIA app 界面缓存（待验证）",
+          "evidence": "实测存在 CEF 布局的 CefCache 目录（78.9 MB，包含在 NVIDIA app 151.5 MB 之内）。未确认删除后是否影响 NVIDIA app 界面资源，故标为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "software_id": "autodesk_desktop",
+      "name_zh": "Autodesk 桌面产品数据（AutoCAD 等）",
+      "name_en": "Autodesk Desktop",
+      "vendor": "Autodesk",
+      "publisher": "Autodesk, Inc.",
+      "category": "行业软件",
+      "package_ids": "",
+      "confidence": 80,
+      "note": "含授权、身份与配置数据",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Autodesk",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "授权/身份/配置数据",
+          "evidence": "实测本机合计 140.9 MB（ODIS 47.7 MB、AutoCAD-OpenInDesktop 44.4 MB、Identity Services 35.7 MB、CER 7.3 MB、AutoCAD 2025 5.0 MB），含授权与登录身份数据，只读保护",
+          "verified": true
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Autodesk\\CER",
+          "kind": "data",
+          "safety": "pending_verification",
+          "label": "错误上报数据（待验证）",
+          "evidence": "Customer Error Reporting 上报数据，实测本机 7.3 MB；可能包含尚未上报的错误报告，未确认可删，标为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "software_id": "pubg_tslgame",
+      "name_zh": "PUBG（绝地求生）游戏数据",
+      "name_en": "PLAYERUNKNOWN'S BATTLEGROUNDS",
+      "vendor": "Krafton",
+      "publisher": "KRAFTON, Inc.",
+      "category": "游戏",
+      "package_ids": "",
+      "confidence": 80,
+      "note": "配置、日志与存档，属用户数据",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\TslGame\\Saved",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "游戏配置与存档",
+          "evidence": "实测本机 %LOCALAPPDATA%\\TslGame 合计 244.6 MB，全部位于 Saved 子目录（配置、日志、存档），属游戏用户数据，只读保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "playwright_browsers",
+      "name_zh": "Playwright 浏览器内核（ms-playwright）",
+      "name_en": "Playwright browsers",
+      "vendor": "Microsoft",
+      "publisher": "Microsoft Corporation",
+      "category": "开发工具",
+      "package_ids": "",
+      "confidence": 80,
+      "note": "按需下载的浏览器内核，删除后需重新下载安装，不是缓存",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\ms-playwright",
+          "kind": "data",
+          "safety": "pending_verification",
+          "label": "已下载的浏览器内核",
+          "evidence": "实测本机占 718.0 MB（chromium-1248 436.4 MB、chromium_headless_shell-1248 277.4 MB、ffmpeg-1013 3.8 MB、winldd-1007 0.2 MB）。这是自动化测试用的浏览器内核而非可再生缓存，删除后须重新下载，因此不做可清理认定，标为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "software_id": "tencent_qq_client",
+      "name_zh": "QQ（腾讯 QQ NT）客户端数据",
+      "name_en": "Tencent QQ (NT)",
+      "vendor": "Tencent",
+      "publisher": "Tencent Technology (Shenzhen) Company Limited",
+      "category": "即时通讯",
+      "package_ids": "",
+      "confidence": 75,
+      "note": "CEF 架构的 QQ 客户端用户数据，含登录态与本地存储",
+      "paths": [
+        {
+          "path": "%APPDATA%\\QQ",
+          "kind": "chat_data",
+          "safety": "protected_readonly",
+          "label": "聊天与登录数据（含本地存储）",
+          "evidence": "实测本机 %APPDATA%\\QQ 合计 227.6 MB，其下 qqex 111.9 MB、Partitions 57.0 MB、Crashpad 40.4 MB，并含 Local Storage、SharedStorage、DIPS、Network 等 Chromium 用户数据目录——属登录态与本地存储，必须保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "quark_cloud_drive",
+      "name_zh": "夸克网盘（Quark Cloud Drive）",
+      "name_en": "Quark Cloud Drive",
+      "vendor": "Alibaba",
+      "publisher": "Alibaba (China) Technology Co., Ltd.",
+      "category": "网盘同步",
+      "package_ids": "",
+      "confidence": 75,
+      "note": "同步索引与登录态，删除会影响同步",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\QuarkCloudDrive",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "同步数据与登录态",
+          "evidence": "实测本机占 98.9 MB（1,197 个文件），为夸克网盘客户端同步数据与登录态，只读保护",
+          "verified": true
+        },
+        {
+          "path": "%LOCALAPPDATA%\\com.quark.clouddrive.desktopwidget.independent",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "桌面组件数据",
+          "evidence": "实测本机占 67.1 MB（324 个文件），为夸克网盘桌面小组件数据（同为 WebView 用户数据），只读保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "everything_search",
+      "name_zh": "Everything 本地搜索",
+      "name_en": "Everything",
+      "vendor": "voidtools",
+      "publisher": "voidtools",
+      "category": "系统增强",
+      "package_ids": "",
+      "confidence": 75,
+      "note": "文件名索引数据库，删除后需重建索引",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Everything",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "文件名索引数据库",
+          "evidence": "实测本机占 34.3 MB（单个索引数据库文件），删除后 Everything 需重新建立全盘索引，故不作为缓存，只读保护",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "software_id": "nvidia_driver_cache",
+      "path": "%LOCALAPPDATA%\\NVIDIA\\DXCache",
+      "set": {
+        "safety": "pending_verification",
+        "verified": false,
+        "label": "DirectX 着色器缓存（待验证）",
+        "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\DXCache（21.0 MB）；这是 NVIDIA 驱动的 D3D 着色器缓存，驱动运行时会自动重建，但叶子名不在本项目的缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护"
+      }
+    },
+    {
+      "software_id": "nvidia_driver_cache",
+      "path": "%LOCALAPPDATA%\\NVIDIA\\GLCache",
+      "set": {
+        "safety": "pending_verification",
+        "verified": false,
+        "label": "OpenGL 着色器缓存（待验证）",
+        "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\GLCache（31.5 MB）；OpenGL 着色器缓存，驱动会自动重建，但叶子名不在缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护"
+      }
+    },
+    {
+      "software_id": "nvidia_driver_cache",
+      "path": "%LOCALAPPDATA%\\NVIDIA\\D3DSCache",
+      "set": {
+        "safety": "pending_verification",
+        "verified": false,
+        "label": "D3D 着色器缓存（待验证）",
+        "evidence": "实测本机存在 %LOCALAPPDATA%\\NVIDIA\\D3DSCache（0.4 MB）；D3D 着色器缓存，驱动会自动重建，但叶子名不在缓存目录名白名单内，按同一安全闸门降级为待验证、默认保护"
+      }
+    }
+  ],
+  "append_paths": [
+    {
+      "software_id": "windows_apps_uwp",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Packages",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "应用商店/系统应用数据根目录",
+          "evidence": "实测本机该目录下此前未被覆盖的部分约 900 MB，例如 MicrosoftWindows.Client.CBS 的 LocalState 446.5 MB、AppData 270.8 MB。UWP 化系统应用的本地状态与设置一律只读保护（更深的具体子目录规则仍然优先）",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "battle_net",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Battle.net\\Cache",
+          "kind": "cache",
+          "safety": "cache_removable",
+          "label": "客户端更新缓存",
+          "evidence": "实测本机 %LOCALAPPDATA%\\Battle.net\\Cache 占 69.7 MB，与已核验的 %LOCALAPPDATA%\\Blizzard Entertainment\\Battle.net\\Cache 同属战网更新缓存，客户端会自行重建",
+          "verified": true
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Battle.net\\BrowserCaches",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "内置浏览器缓存（待验证）",
+          "evidence": "实测本机占 65.9 MB，内部为数字构建号目录加 common、LocalPrefs.json，属 CEF 布局的浏览器缓存；未确认删除后是否影响战网商店页显示，故标为待验证、默认保护",
+          "verified": false
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Battle.net",
+          "kind": "config",
+          "safety": "protected_readonly",
+          "label": "客户端数据根目录（含登录态）",
+          "evidence": "实测本机合计 136.0 MB，其中 Account 与 CachedData.db 为登录态，必须保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "vscode",
+      "paths": [
+        {
+          "path": "%APPDATA%\\Code\\Crashpad",
+          "kind": "data",
+          "safety": "pending_verification",
+          "label": "崩溃转储数据（待验证）",
+          "evidence": "实测本机 %APPDATA%\\Code\\Crashpad 占 164.9 MB（Crashpad 崩溃转储），删掉不影响编辑器功能，但未确认是否含待上报诊断信息，故标为待验证、默认保护",
+          "verified": false
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\vscode-cpptools",
+          "kind": "data",
+          "safety": "protected_readonly",
+          "label": "C/C++ 扩展 IntelliSense 数据",
+          "evidence": "实测本机占 100.0 MB；C/C++ 扩展的 IntelliSense 索引与配置数据库，删除会丢失索引，只读保护",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "software_id": "win_font_cache",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\FontCache",
+          "kind": "cache",
+          "safety": "pending_verification",
+          "label": "用户级字体缓存（待验证）",
+          "evidence": "实测本机占 34.9 MB；与已记录的系统级字体缓存同属 FontCache 服务，删除需先停服务，故同样标为待验证、默认保护",
+          "verified": false
+        }
+      ]
+    }
+  ]
+}

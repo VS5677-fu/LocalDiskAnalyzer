@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "description": "本地磁盘分析工具 - 软件缓存识别规则。外置于 EXE 同级目录，可直接编辑，无需重新编译。",
+    "path_syntax": "路径支持 %ENVVAR% 变量展开；'*' 匹配任意单层目录名；'**' 匹配任意多层目录（可用于匹配任意盘符上的安装目录）。匹配不区分大小写。",
+    "type_labels": {
+      "cache": "缓存可清理",
+      "protected": "基本不可动",
+      "forbidden": "不能动"
+    },
+    "safety": "type=cache 的路径才会进入清理候选；命中 protect_patterns 的路径一律排除，即使它位于 cache 路径内部。"
+  },
+  "protect_patterns": [
+    "*\\cookies",
+    "*\\cookies-journal",
+    "*\\login data*",
+    "*\\web data*",
+    "*\\history*",
+    "*\\bookmarks*",
+    "*\\favicons*",
+    "*\\top sites*",
+    "*\\local storage\\*",
+    "*\\session storage\\*",
+    "*\\indexeddb\\*",
+    "*\\service worker\\*",
+    "*\\extensions\\*",
+    "*\\preferences",
+    "*\\wechat files\\*",
+    "*\\tencent files\\*",
+    "*\\msgattach*",
+    "*\\filestorage\\*",
+    "*\\com.lveditor.draft*",
+    "*\\drafts\\*",
+    "*\\jianyingpro drafts\\*",
+    "*\\adobe\\*settings*",
+    "*\\adobe\\*preferences*",
+    "*\\autodesk\\*settings*",
+    "*\\autodesk\\*license*",
+    "*\\adlm\\*"
+  ],
+  "rules": [
+    {
+      "id": "chrome",
+      "software": "谷歌 Chrome 浏览器（Google Chrome）",
+      "note": "谷歌 Chrome 浏览器（Google Chrome）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Cache",
+          "type": "cache",
+          "label": "网页缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Code Cache",
+          "type": "cache",
+          "label": "代码缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\GPUCache",
+          "type": "cache",
+          "label": "GPU 缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\ShaderCache",
+          "type": "cache",
+          "label": "着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\GrShaderCache",
+          "type": "cache",
+          "label": "图形着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\Media Cache",
+          "type": "cache",
+          "label": "媒体缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\ShaderCache",
+          "type": "cache",
+          "label": "着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\GrShaderCache",
+          "type": "cache",
+          "label": "图形着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\BrowserMetrics",
+          "type": "cache",
+          "label": "浏览器指标缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*\\JumpListIcons",
+          "type": "cache",
+          "label": "跳转列表图标缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\*",
+          "type": "protected",
+          "label": "浏览器用户配置文件与数据"
+        },
+        {
+          "path": "%APPDATA%\\Google\\Chrome\\User Data",
+          "type": "protected",
+          "label": "浏览器用户配置（书签/密码/登录态）"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "edge",
+      "software": "微软 Edge 浏览器（Microsoft Edge）",
+      "note": "微软 Edge 浏览器（Microsoft Edge）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Cache",
+          "type": "cache",
+          "label": "网页缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Code Cache",
+          "type": "cache",
+          "label": "代码缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\GPUCache",
+          "type": "cache",
+          "label": "GPU 缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\ShaderCache",
+          "type": "cache",
+          "label": "着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\GrShaderCache",
+          "type": "cache",
+          "label": "图形着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*\\Media Cache",
+          "type": "cache",
+          "label": "媒体缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\ShaderCache",
+          "type": "cache",
+          "label": "着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\GrShaderCache",
+          "type": "cache",
+          "label": "图形着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\BrowserMetrics",
+          "type": "cache",
+          "label": "浏览器指标缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\*",
+          "type": "protected",
+          "label": "浏览器用户配置文件与数据"
+        },
+        {
+          "path": "%APPDATA%\\Microsoft\\Edge\\User Data",
+          "type": "protected",
+          "label": "浏览器用户配置（收藏夹/密码/登录态）"
+        }
+      ],
+      "aliases": [
+        "Microsoft Edge"
+      ]
+    },
+    {
+      "id": "firefox",
+      "software": "火狐浏览器（Mozilla Firefox）",
+      "note": "火狐浏览器（Mozilla Firefox）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\cache2",
+          "type": "cache",
+          "label": "网页缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\startupCache",
+          "type": "cache",
+          "label": "启动缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\shader-cache",
+          "type": "cache",
+          "label": "着色器缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\thumbnails",
+          "type": "cache",
+          "label": "缩略图缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*",
+          "type": "protected",
+          "label": "浏览器用户配置文件与数据"
+        },
+        {
+          "path": "%APPDATA%\\Mozilla\\Firefox\\Profiles",
+          "type": "protected",
+          "label": "浏览器用户配置（书签/密码）"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "adobe",
+      "software": "Adobe 创意软件（Photoshop/PS、Premiere Pro/PR、AE 等）",
+      "note": "Adobe 创意软件（Photoshop/PS、Premiere Pro/PR、AE 等）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%APPDATA%\\Adobe\\CameraRaw\\Cache",
+          "type": "cache",
+          "label": "CameraRaw缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Adobe\\CameraRaw\\Cache",
+          "type": "cache",
+          "label": "CameraRaw缓存"
+        },
+        {
+          "path": "%APPDATA%\\Adobe\\Common\\Media Cache",
+          "type": "cache",
+          "label": "媒体缓存"
+        },
+        {
+          "path": "%APPDATA%\\Adobe\\Common\\Media Cache Files",
+          "type": "cache",
+          "label": "媒体缓存文件"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Adobe\\Common\\Media Cache Files",
+          "type": "cache",
+          "label": "媒体缓存文件"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Adobe\\Acrobat\\*\\Cache",
+          "type": "cache",
+          "label": "Acrobat缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Adobe\\Acrobat\\*\\SharedData\\Cache",
+          "type": "cache",
+          "label": "Acrobat共享缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Adobe\\TypeSupport",
+          "type": "cache",
+          "label": "字体缓存"
+        },
+        {
+          "path": "%APPDATA%\\Adobe\\*",
+          "type": "protected",
+          "label": "Adobe 用户设置与预设"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "autodesk",
+      "software": "欧特克 Autodesk 桌面产品（AutoCAD/Revit/3ds Max 等）",
+      "note": "欧特克 Autodesk 桌面产品（AutoCAD/Revit/3ds Max 等）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Autodesk\\Web Services",
+          "type": "cache",
+          "label": "Autodesk网络服务缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Autodesk\\CER",
+          "type": "cache",
+          "label": "错误报告缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Autodesk\\*\\Cache",
+          "type": "cache",
+          "label": "产品缓存"
+        },
+        {
+          "path": "%APPDATA%\\Autodesk\\*",
+          "type": "protected",
+          "label": "Autodesk 用户设置与许可数据"
+        },
+        {
+          "path": "%PROGRAMDATA%\\Autodesk",
+          "type": "forbidden",
+          "label": "Autodesk 共享组件与许可服务"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "wechat",
+      "software": "微信（WeChat）",
+      "note": "微信：腾讯旗下的社交软件，支持聊天、文件传输和音视频通话。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Tencent\\WeChat\\Cache",
+          "type": "cache",
+          "label": "微信缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Tencent\\WeChat\\Temp",
+          "type": "cache",
+          "label": "微信临时文件"
+        },
+        {
+          "path": "%APPDATA%\\Tencent\\WeChat\\Temp",
+          "type": "cache",
+          "label": "微信临时文件"
+        },
+        {
+          "path": "%USERPROFILE%\\Documents\\WeChat Files",
+          "type": "forbidden",
+          "label": "聊天记录与接收文件"
+        },
+        {
+          "path": "%APPDATA%\\Tencent\\WeChat",
+          "type": "forbidden",
+          "label": "微信用户数据（配置与登录态）"
+        },
+        {
+          "path": "%APPDATA%\\Tencent\\xwechat",
+          "type": "protected",
+          "label": "聊天与登录数据",
+          "note": "实测本机 %APPDATA%\\Tencent\\xwechat 存在 All Users、config、login、log、crashinfo、net 等子项，属聊天记录与账号数据"
+        },
+        {
+          "path": "%APPDATA%\\Tencent",
+          "type": "protected",
+          "label": "腾讯客户端用户数据根目录",
+          "note": "实测本机占 1151.7 MB，主要为微信（xwechat）数据。QQ 浏览器子目录另有专门规则；聊天/登录/配置数据一律只读保护"
+        }
+      ],
+      "aliases": [
+        "Tencent WeChat",
+        "微信",
+        "微信（WeChat）客户端数据"
+      ]
+    },
+    {
+      "id": "qq",
+      "software": "腾讯 QQ",
+      "note": "腾讯 QQ：腾讯旗下的社交软件，支持文字、语音、视频聊天及文件传输。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\Tencent\\QQ\\Temp",
+          "type": "cache",
+          "label": "QQ临时文件"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Tencent\\QQ\\Cache",
+          "type": "cache",
+          "label": "QQ缓存"
+        },
+        {
+          "path": "%APPDATA%\\Tencent\\QQ\\Temp",
+          "type": "cache",
+          "label": "QQ临时文件"
+        },
+        {
+          "path": "%USERPROFILE%\\Documents\\Tencent Files",
+          "type": "forbidden",
+          "label": "聊天记录与接收文件"
+        },
+        {
+          "path": "%APPDATA%\\Tencent\\QQ",
+          "type": "forbidden",
+          "label": "QQ 用户数据（配置与登录态）"
+        },
+        {
+          "path": "%APPDATA%\\QQ",
+          "type": "protected",
+          "label": "聊天与登录数据（含本地存储）",
+          "note": "实测本机 %APPDATA%\\QQ 合计 227.6 MB，其下 qqex 111.9 MB、Partitions 57.0 MB、Crashpad 40.4 MB，并含 Local Storage、SharedStorage、DIPS、Network 等 Chromium 用户数据目录——属登录态与本地存储，必须保护"
+        }
+      ],
+      "aliases": [
+        "QQ",
+        "Tencent QQ",
+        "Tencent QQ (NT)",
+        "腾讯 QQ",
+        "腾讯 QQ（QQ NT）客户端数据"
+      ]
+    },
+    {
+      "id": "jianying",
+      "software": "剪映（JianyingPro / CapCut）",
+      "note": "剪映（JianyingPro / CapCut）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%LOCALAPPDATA%\\JianyingPro\\User Data\\Cache",
+          "type": "cache",
+          "label": "剪映缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\JianyingPro\\Cache",
+          "type": "cache",
+          "label": "剪映缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\JianyingPro\\User Data\\Cache\\effect",
+          "type": "cache",
+          "label": "特效缓存"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\JianyingPro\\User Data\\Projects",
+          "type": "forbidden",
+          "label": "工程文件"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\JianyingPro\\User Data\\Drafts",
+          "type": "forbidden",
+          "label": "草稿文件"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "huorong",
+      "software": "火绒安全软件（杀毒本体）",
+      "note": "火绒安全软件（杀毒本体）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "**\\Huorong\\Sysdiag",
+          "type": "forbidden",
+          "label": "杀毒引擎本体"
+        },
+        {
+          "path": "%PROGRAMFILES%\\Huorong",
+          "type": "forbidden",
+          "label": "杀毒程序安装目录"
+        },
+        {
+          "path": "%PROGRAMDATA%\\Huorong",
+          "type": "forbidden",
+          "label": "杀毒运行数据"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "windows_update",
+      "software": "Windows 更新缓存（微软系统更新）",
+      "note": "Windows 更新缓存（微软系统更新）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%SYSTEMROOT%\\SoftwareDistribution\\Download",
+          "type": "cache",
+          "label": "更新下载缓存"
+        },
+        {
+          "path": "%SYSTEMROOT%\\Temp",
+          "type": "cache",
+          "label": "系统临时文件"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\Temp",
+          "type": "cache",
+          "label": "用户临时文件"
+        },
+        {
+          "path": "%SYSTEMROOT%\\Prefetch",
+          "type": "cache",
+          "label": "预读取缓存"
+        },
+        {
+          "path": "%SYSTEMROOT%\\Logs\\CBS",
+          "type": "cache",
+          "label": "组件安装日志"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "microsoft_system",
+      "software": "Microsoft（系统目录），微软 Windows 系统目录",
+      "note": "Microsoft（系统目录），微软 Windows 系统目录：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%SYSTEMROOT%",
+          "type": "protected",
+          "label": "Windows 系统目录"
+        },
+        {
+          "path": "%SYSTEMROOT%\\WinSxS",
+          "type": "forbidden",
+          "label": "WinSxS 组件存储"
+        },
+        {
+          "path": "%PROGRAMDATA%\\Microsoft",
+          "type": "protected",
+          "label": "系统级共享数据"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "program_files",
+      "software": "程序安装目录（保护）",
+      "note": "程序安装目录（保护）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%PROGRAMFILES%",
+          "type": "forbidden",
+          "label": "64 位程序安装目录"
+        },
+        {
+          "path": "%PROGRAMFILES(X86)%",
+          "type": "forbidden",
+          "label": "32 位程序安装目录"
+        },
+        {
+          "path": "%PROGRAMDATA%",
+          "type": "protected",
+          "label": "程序共享数据"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "nvidia",
+      "software": "NVIDIA（驱动公共数据），英伟达显卡驱动",
+      "note": "NVIDIA（驱动公共数据），英伟达显卡驱动：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%PROGRAMDATA%\\NVIDIA Corporation",
+          "type": "protected",
+          "label": "驱动共享数据"
+        },
+        {
+          "path": "%PROGRAMFILES%\\NVIDIA Corporation",
+          "type": "protected",
+          "label": "驱动组件安装目录"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "intel",
+      "software": "Intel（英特尔）",
+      "note": "Intel（英特尔）：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%PROGRAMDATA%\\Intel",
+          "type": "protected",
+          "label": "Intel 驱动共享数据"
+        },
+        {
+          "path": "%PROGRAMFILES%\\Intel",
+          "type": "protected",
+          "label": "Intel 驱动组件目录"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "id": "oem_acer",
+      "software": "OEM（宏碁 Acer），厂商预装组件",
+      "note": "OEM（宏碁 Acer），厂商预装组件：本地磁盘中识别到的系统组件或应用软件。",
+      "paths": [
+        {
+          "path": "%PROGRAMFILES%\\Acer",
+          "type": "protected",
+          "label": "Acer 预装组件"
+        },
+        {
+          "path": "%PROGRAMFILES%\\Acer Incorporated",
+          "type": "protected",
+          "label": "Acer 预装组件"
+        },
+        {
+          "path": "%PROGRAMDATA%\\Acer",
+          "type": "protected",
+          "label": "Acer 共享数据"
+        }
+      ],
+      "aliases": []
+    }
+  ]
+}

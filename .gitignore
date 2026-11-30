@@ -1,0 +1,22 @@
+# 虚拟环境与打包产物
+.venv/
+build/
+dist/
+dist.zip
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行时生成：识别数据库由 software_seed.json + software_rules.json 构建，不入库
+software_database.db
+*.db.bak-*
+
+# 运行时日志（含本机路径）
+logs/
+
+# 用户自定义规则属于用户数据，绝不入库
+user_rules.json
+
+# 手工备份
+*.bak-*
