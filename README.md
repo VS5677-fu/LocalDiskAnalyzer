@@ -1,100 +1,93 @@
-# 本地磁盘分析工具（LocalDiskAnalyzer）
+# Local Disk Analyzer
 
-> 一行一个软件：这 4.2 GB 到底是哪个软件的，删之前先看清楚。
+> One row per app: see whose 4.2 GB it is, and what breaks if you delete it.
 
-市面上的清理软件大多只回答“这里有多少可以清”。
-这个工具先回答**“这是谁的”**，再回答“能不能删”。
+Most cleanup tools answer one question: **“how much can I free?”**
+This one answers the question that actually matters first: **“whose files are these?”**
 
-## 下载即用（Windows 10/11 x64）
+![Main window](docs/screenshot-en.png)
 
-**👉 [前往 Releases 下载](../../releases/latest)**
+*Screenshot uses demo data; names, descriptions and safety states come from the real program.*
 
-推荐下载 `LocalDiskAnalyzer-v1.5.0-win64.zip`，解压后双击 `LocalDiskAnalyzer.exe` 即可，
-**不需要安装 Python、不需要任何运行库**。首次运行请在 UAC 提示中点「是」。
+## Download and run (Windows 10/11 x64)
 
-- 只想要主程序：直接下载 `LocalDiskAnalyzer.exe`（规则与识别库已内置）。
-- 完整步骤、四种安全状态、常见问题：见 **[使用说明.md](使用说明.md)**。
+**👉 [Get the latest release](../../releases/latest)**
 
-> 程序未购买代码签名证书，首次运行可能出现 SmartScreen 提示，
-> 点「更多信息」→「仍要运行」即可。
+Two editions, same engine — pick your language:
 
-## 适用场景
-
-- **磁盘清理**：看清每个文件夹属于哪个软件，再决定清不清
-- **C 盘清理 / C 盘空间不足**：定位占空间最大的软件与缓存，而不是盲删目录
-- **想知道"这几十 GB 是谁吃的"**：按软件汇总占用，含缓存与受保护数据
-- **不敢用一键清理**：怕误删聊天记录、工程文件、游戏存档的人
-- **帮别人清电脑**：说明列能直接讲清楚"这个能删、这个不能删"
-
-关键词：磁盘清理、C盘清理、C盘瘦身、磁盘空间分析、缓存清理、软件占用分析、Windows 清理工具、磁盘占用排行
-
-![主界面](docs/screenshot-main.png)
-
-*截图为演示数据（界面、中文名与说明文案均由真实程序产生）。*
-
----
-
-## 它和普通清理软件差在哪
-
-| | 普通清理软件 | 本工具 |
+| Edition | File | Interface |
 | --- | --- | --- |
-| 展示方式 | 一堆目录 + 一个总大小 | **一行一个软件**：总占用、可清理量、说明 |
-| 你不知道的 | 这 8 GB 是什么？删了会怎样？ | 说明列写明：这个软件是干什么的、这个目录里可能有什么、为什么不能删 |
-| 权限边界 | 识别到就当垃圾 | **识别到 ≠ 允许删**：认出是 QQ 只表示归属，不因此获得删除权限 |
-| 安全等级 | 能清 / 不能清 | 可清理（缓存）· 受保护（只读）· 禁止清理 · 未知，默认受保护 |
-| 删除方式 | 一键全清 | 逐条列出绝对路径与大小，默认移入回收站 |
-| 联网 | 常常要上传文件清单 | **全程离线**，不联网、不登录、不上传 |
+| English | `LocalDiskAnalyzer-en-v1.5.0-win64.zip` | Fully English UI and report |
+| 中文 | `LocalDiskAnalyzer-v1.5.0-win64.zip` | Fully Chinese UI and report |
 
----
+Both are portable: unzip, run the `.exe`, approve the UAC prompt. **No Python, no runtime, no installer.**
+Single-file builds are attached too, if you only want the executable.
 
-## 核心特性
+> The binaries are not code-signed, so Windows SmartScreen may warn once:
+> choose **More info → Run anyway**.
 
-### 1. 按软件归属归集
+## Why it is different
 
-同一软件散落在 `Program Files`、`AppData`、`ProgramData`、`Documents` 等不同位置的目录，会归到**同一行**。多个缓存目录（例如 Edge 的 `ShaderCache`、`GrShaderCache`、`BrowserMetrics`）一次清理全部覆盖，不会只清第一个。
+| | Typical cleaner | Local Disk Analyzer |
+| --- | --- | --- |
+| What you see | A list of folders and a total | **One row per app**: total size, cleanable size, what the folder is |
+| What you don't know | What is this 8 GB? What breaks? | The Details column explains what the app is and why some folders must stay |
+| Permission model | Recognised ⇒ deletable | **Recognised ≠ allowed to delete.** Knowing a folder belongs to an app grants no cleanup right |
+| States | Cleanable / not | Cleanable (cache) · Protected (read-only) · Never delete · Unknown (protected by default) |
+| Deletion | One big button | Every absolute path and size listed, Recycle Bin by default |
+| Network | Often uploads file lists | **Fully offline** — no account, no telemetry, no upload |
 
-只扫一个文件夹时，表格也会提示“另有 N 处位置本次未计入”。
+## What it does
 
-### 2. 说明列讲人话，不说套话
+- **Groups by software.** Folders scattered across `Program Files`, `AppData`, `ProgramData` and `Documents` collapse into one row. When an app keeps several cache folders (for example Edge's `ShaderCache`, `GrShaderCache` and `BrowserMetrics`), one click covers all of them — not just the first.
+- **Explains the row.** The Details column tells you what the app is, what that folder holds, and why it is protected — for example *“WeChat — messaging app from Tencent. Temporary cache is cleanable; chat history, received files and login state are protected.”*
+- **Keeps cleanup on a short leash.** Only cache folders that the recognition data marks as verified, and that pass every safety check, can enter a cleanup plan.
+- **Classifies content too.** Files that belong to no app are grouped as images, video, audio, documents, archives, source code, databases, fonts or logs. These groups are for analysis only — always protected, never cleaned.
+- **Uninstalls through the app itself.** The Uninstall button runs the app's own uninstaller after you confirm; the tool never deletes an installation folder by hand.
+- **Exports an offline report.** A single HTML file you can open or send; the report and the window share the same data source.
 
-- 微信 → 腾讯旗下的社交软件，支持聊天、文件传输和音视频通话
-- 微软 Office → 微软旗下的办公软件，主程序与文档相关目录
-- 每个受保护目录都会写清**具体用途 + 为什么保护**，而不是统一显示“基本不可动”。
+## How to use it
 
-### 3. 识别 ≠ 允许删除
+1. Pick a drive (or **Choose folder**) and press **Start scan**. Scanning is read-only and can be stopped; partial results are still usable.
+2. Read the table: **Software / folder · Total size · Cleanable · Details**.
+3. Filter with the search box or the state chips; click a column header to sort.
+4. Select a row → **Show paths**, **Clean cache** or **Uninstall…**.
+5. Before anything is deleted, a dialog lists every path and size. The default is **move to Recycle Bin**; permanent deletion is a separate, explicit choice. Only the contents of cache folders are removed — the folder itself stays.
 
-清理权限只来自两类东西：
+When nothing safe is left to clean, the button disables itself and says *“no cache that is safe to clean.”*
 
-1. 规则里**明确标为缓存**且经过核验的目录；
-2. 通过 `protect_patterns`、路径层数、叶子名白名单、路径边界、重解析点、用户数据保护等多项检查。
+## Safety model
 
-任何一条不满足就不进入清理计划，并写明原因。**保护规则永远优先于清理规则。**
+| Measure | What it means |
+| --- | --- |
+| Read-only scan | No file is created, moved or deleted while scanning |
+| Protection first | `protect_patterns`, system folders, user settings, chat history and game saves always win over cleanup rules |
+| Cache allowlist | Only verified cache folders can be cleaned at all |
+| Per-path review | Absolute path, existence, path boundary, depth, leaf-name allowlist, symlinks and reparse points are checked for every target |
+| Recycle Bin by default | Permanent deletion must be chosen explicitly and confirmed twice |
+| Fail-soft | A locked file is logged and skipped; the remaining paths still run |
+| Accounting check | Cleanable + protected + unidentified must equal the scanned size — the UI and the report both verify it |
 
-### 4. 内容分类
+## Recognition data
 
-未命中软件规则的文件也会按内容归为图片、视频、音频、文档、压缩包与磁盘镜像、开发项目与源代码、数据库、字体、日志等。这些分类只用于空间分析，**全部默认受保护，不参与清理**。
+| Item | Count |
+| --- | --- |
+| Software / game entries | 643 |
+| Path rules | 1,573 |
+| Aliases | 3,407 |
+| Protection patterns | 26 |
+| Rules explicitly verified as cleanable cache | 140 |
 
-### 5. 跨位置补扫与按软件卸载
+That ratio is deliberate: **most of the data exists to answer “whose is this?”, not to grant deletion.**
 
-- 只读读取注册表卸载项、PE 版本资源、AppX 包目录，建立“软件 → 路径”清单。
-- 选中一行可调用该软件**自带的卸载程序**（确认后才启动）；本工具从不直接删除安装目录。
-- 离线读取 Steam / Epic 的本地清单，已安装游戏显示独立名称。
+## Two editions
 
-### 6. 离线 HTML 报告
+The English build is generated from the same sources by `tools/build_en.py`:
+UI strings, dialogs, the HTML report and the built-in rule text are translated; software names come from the English names in the recognition data.
+Safety classification, cleanup permissions and protection patterns are byte-for-byte the same in both editions.
+The Chinese build is the reference implementation.
 
-扫描结果可导出为单文件 HTML，离线用浏览器打开，可打印或转发。报告与界面共用同一份归集数据，不会出现“表里和报告里数字不一样”。
-
----
-
-## 快速开始
-
-### 方式一：使用打包好的 EXE
-
-1. 下载 `LocalDiskAnalyzer.exe`（Windows 10/11 x64）。
-2. 首次运行，Windows 会弹出 UAC 提示 —— 允许以管理员身份运行（要遍历全盘并清理缓存，普通权限读不全）。
-3. 选择磁盘或文件夹，点击“开始扫描”。
-
-### 方式二：从源码运行
+## Build from source
 
 ```bat
 git clone https://github.com/VS5677-fu/LocalDiskAnalyzer.git
@@ -104,155 +97,78 @@ py -3.11 -m venv .venv
 call .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
 
-:: 首次构建本地识别数据库（从种子数据生成）
+:: build the local recognition database (generated from the seed data)
 python software_db.py --build
 
 python main.py
 ```
 
-> 识别数据库 `software_database.db` 是构建产物，不随仓库分发。没有它程序也能启动，但只能使用内置 JSON 规则，识别范围会小很多。
-
-### 构建单文件 EXE
+Build a single-file executable:
 
 ```bat
 build.bat
 ```
 
-脚本会复用可用的 `.venv`、安装依赖、调用 PyInstaller、重建并校验识别库，最后把 `software_rules.json` 与 `software_database.db` 复制到 `dist\`。产物为 `dist\LocalDiskAnalyzer.exe`。
+The script reuses an existing `.venv`, installs dependencies, runs PyInstaller, rebuilds and validates the database, then copies `software_rules.json` and `software_database.db` next to the EXE.
+Output: `dist\LocalDiskAnalyzer.exe`.
 
-也可手动执行：
-
-```bat
-python -m PyInstaller --clean --noconfirm LocalDiskAnalyzer.spec
-python software_db.py --build
-python software_db.py --validate
-```
-
----
-
-## 使用流程
-
-1. 选磁盘 → **开始扫描**（只读，随时可停止，取消后的部分结果也能导出）。
-2. 看表格：**软件 / 目录**、**总占用**、**可清理**、**说明**。
-3. 用搜索框或“全部 / 可清理 / 受保护 / 未识别”筛选，点表头可按列排序。
-4. 选中一行 → **查看路径** / **清理缓存** / **卸载…**。
-5. 清理前会弹窗列出**每一条**实际待清理的绝对路径和预计大小：
-   - 默认 **移入回收站**（永久删除需要你主动选择并再次确认）；
-   - 只清空缓存目录**内部的**内容，缓存文件夹本身保留。
-6. 清理后自动复核该软件的所有关联路径，刷新占用与汇总；没有可清理内容时按钮自动禁用并提示“未发现可安全清理的缓存”。
-
----
-
-## 安全设计
-
-| 措施 | 说明 |
-| --- | --- |
-| 只读扫描 | 扫描阶段不删除、不移动、不修改任何文件 |
-| 保护规则优先 | `protect_patterns`、系统目录、用户配置、聊天记录、存档默认受保护 |
-| 缓存白名单 | 只有数据库/JSON 中已核验的缓存目录才可能被清理 |
-| 逐路径复核 | 规范路径、存在性、路径边界、层数、叶子名、符号链接/重解析点逐条检查 |
-| 默认回收站 | 永久删除必须主动选择并二次确认 |
-| 单项失败不阻断 | 某个文件删不掉，记录日志并继续处理其余路径 |
-| 账目自洽 | 可清理 + 受保护 + 未识别 = 已统计大小，界面与报告都会校验 |
-| 不跟随链接 | 不进入符号链接、联接点与重解析点目录，避免重复计数或越界删除 |
-
----
-
-## 识别库与自定义规则
-
-随包分发的识别库（v1.5.0）：
-
-| 项目 | 数量 |
-| --- | --- |
-| 软件 / 游戏实体 | 643 |
-| 路径规则 | 1573 |
-| 别名 | 3407 |
-| 保护模式 | 26 |
-| 其中已核验为“可清理缓存”的规则 | 140 |
-
-`140 / 1573` 这个比例是刻意保持的：**绝大多数规则只用来回答“这是谁的”，不授予删除权限。**
-
-### 三份数据的优先级
-
-```
-内置 software_rules.json  >  用户规则 user_rules.json  >  识别库 software_database.db
-```
-
-- `software_rules.json`：人工核验的内置规则（含说明文案与保护模式）。
-- `software_seed.json`：种子数据源（软件实体、路径、安全等级、证据说明），用于构建数据库。
-- `user_rules.json`：**用户自己的规则，升级不会覆盖**，不会随仓库分发。
-
-### 把未知目录登记为自定义规则
-
-```bat
-python software_db.py --learn "D:\某软件\Cache" --name "某软件" --id my_software
-```
-
-默认写成**受保护**。只有显式加 `--allow-cache`、且叶子名在缓存白名单内、路径层数足够、不与保护模式冲突时，才会写成可清理。
-
-### 命令行工具
+## Project layout
 
 ```text
-python software_db.py --build                 从 JSON 与种子数据重建数据库（原子替换）
-python software_db.py --validate              校验数据库完整性与规则安全性
-python software_db.py --stats                 输出统计
-python software_db.py --explain "C:\..."      解释某个路径为何（未）被识别
-python software_db.py --learn "C:\..." --name 名称
+main.py                  UI + scan / grouping / cleanup pipeline
+analyzer_ui.py           Presentation only: layout and the native result table
+software_db.py           SQLite recognition database: build, validate, query, CLI
+evidence.py              Offline install-record collection (uninstall entries, PE version info, AppX)
+footprint.py             Software entities and footprints (many paths → one software_id)
+game_evidence.py         Bounded offline Steam / Epic manifests (grants no cleanup rights)
+software_rules.json      Built-in, hand-verified rules
+software_seed.json       Seed data used to build the database
+LocalDiskAnalyzer.spec   PyInstaller build definition
+build.bat                One-click build
+tools/build_en.py        Generates the English edition from the same sources
+tests/                   Unit tests (only touch their own temp folders)
+docs/                    Documentation and screenshots
 ```
 
----
-
-## 项目结构
+## Command line
 
 ```text
-main.py              界面 + 扫描/归集/清理主流程
-analyzer_ui.py       纯展示层：布局与轻量原生表格
-software_db.py       SQLite 识别库：构建、校验、导入、查询、命令行
-evidence.py          离线证据采集（注册表卸载项、PE 版本资源、AppX）
-footprint.py         软件实体与足迹：把散落各处的路径归到同一 software_id
-game_evidence.py     有界的离线 Steam / Epic 清单读取（不授予清理权限）
-software_rules.json  内置人工核验规则
-software_seed.json   种子数据（构建 database 用）
-LocalDiskAnalyzer.spec  PyInstaller 打包配置
-build.bat           一键构建脚本
-tests/              单元测试（只操作自建临时目录）
-docs/               文档与截图
+python software_db.py --build        Rebuild the database from JSON + seed (atomic replace)
+python software_db.py --validate     Validate integrity and rule safety
+python software_db.py --stats        Print stats
+python software_db.py --explain "C:\..."   Explain why a path is (not) recognised
+python software_db.py --learn "C:\..." --name "Some App"
 ```
 
----
+`--learn` writes a user rule as **protected** by default; `--allow-cache` is required to even request cleanup rights, and it still has to pass the safety checks.
 
-## 开发与测试
+## Tests
 
 ```bat
 python -m unittest discover -s tests -t .
 ```
 
-测试中的删除**只作用于测试自己创建的临时目录**，不清理真实缓存、不启动真实卸载器、不触碰用户数据。
+Destructive tests only touch folders the tests create themselves — never your real cache, never a real uninstaller.
 
----
+## Limitations
 
-## 已知限制
+- Windows 10 / 11 x64 only; the executable requests administrator rights.
+- Recognition is strict path matching. Folders it cannot identify are reported as unidentified and protected by default — it does not guess.
+- A Steam library hidden in an unregistered folder can be missed.
+- “Logical size moved to the Recycle Bin” is not the same as free space; the tool never empties the Recycle Bin.
+- There is no “clean everything” button. That is the point: every deletion is reviewed.
 
-- 仅支持 **Windows 10 / 11 x64**；EXE 默认请求管理员权限。
-- 识别是**基于路径与安装记录**的严格匹配，不做模糊猜测；识别不到的目录如实显示“未识别”，并按受保护处理。
-- 未登记且深藏在其他目录的 Steam 库可能漏识别。
-- “移入回收站的逻辑大小”不等于磁盘立即释放的空间；程序不会自动清空回收站。
-- 不提供“一键全盘清理”，这是刻意的设计：**任何删除都需要你逐项确认**。
+## Privacy
 
----
+- Fully offline: no network code, no account, no upload of file names or paths.
+- The registry is read-only.
+- Reports and logs stay on your machine.
 
-## 隐私
-
-- 全程离线：不联网、不登录、不上传任何文件名或路径。
-- 只读注册表，不写入、不修改、不删除任何键值。
-- 报告与日志只保存在本机。
-
----
-
-## 免责声明
-
-本工具按“现状”提供。清理操作由你确认后执行，**请先自行备份重要数据**。作者不对因使用本工具造成的数据丢失或系统问题承担责任。
-
-## 许可
+## License
 
 [MIT](LICENSE)
+
+## 中文说明
+
+- 中文版使用说明：[使用说明.md](使用说明.md)
+- 中文变更记录：[README_中文.md](README_中文.md)

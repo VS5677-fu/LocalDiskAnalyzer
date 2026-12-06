@@ -1,0 +1,2788 @@
+{
+ "plain": [
+  {
+   "zh": "本地磁盘分析工具",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "缓存可清理",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "基本不可动",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "不能动",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "其他未知目录",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "未能可靠识别归属；默认受保护，不可清理",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "可清理（缓存）",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "受保护（只读）",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "禁止清理",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "未知，默认受保护",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "文档",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "下载",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "图片",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "视频",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "音乐",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "桌面",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "系统文件",
+   "funcs": [
+    "<module>",
+    "category_for",
+    "content_type_for"
+   ]
+  },
+  {
+   "zh": "应用软件",
+   "funcs": [
+    "<module>",
+    "category_for",
+    "content_type_for"
+   ]
+  },
+  {
+   "zh": "用户文件",
+   "funcs": [
+    "<module>",
+    "category_for",
+    "content_type_for"
+   ]
+  },
+  {
+   "zh": "缓存与临时文件",
+   "funcs": [
+    "<module>",
+    "category_for",
+    "content_type_for"
+   ]
+  },
+  {
+   "zh": "其他",
+   "funcs": [
+    "<module>",
+    "category_for"
+   ]
+  },
+  {
+   "zh": "校园网认证/拨号自动登录工具的配置或运行数据；未确认具体内容前保留",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "游戏反作弊组件及相关运行数据；受保护，不建议手动删除",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "暴雪战网客户端的配置、更新缓存与日志；只允许清理明确识别的临时缓存",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "暴雪游戏的缓存、日志或设置；需区分可清理缓存与用户设置",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "电脑厂商服务中心/设备管理组件；驱动、设备管理或恢复相关内容应保留",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "AutoCAD、Revit、3ds Max 等软件的配置、缓存与许可相关文件；需区分缓存与配置/许可数据",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": ".NET 程序集缓存（DLL 缓存），用于加速程序运行；不建议手动删除",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "微信客户端数据，可能包含账号配置、聊天记录、接收文件或缓存；仅清理明确识别的临时缓存",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "Office 应用数据，可能包含文档恢复、模板、配置或缓存；只允许清理明确的临时缓存",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "显卡驱动或 NVIDIA 应用共享运行数据；驱动和配置相关内容受保护",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "可能包含用户自定义备份文件；未确认内容前保留",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "通用缓存目录，可能被多个应用共用；只有确认归属且符合缓存白名单时才可清理",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "系统与恢复文件",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "Windows 系统、恢复环境及设备恢复相关文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "其他缓存与临时数据",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "尚未归属到具体软件的缓存或临时数据；仅分类展示，不自动清理。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "其他应用与应用数据",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "尚未归属到具体产品的程序文件、运行组件、配置或应用数据。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "按文件格式识别的照片、截图、插画和其他图像文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "按文件格式识别的影片、录像、剪辑素材和其他视频文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "音频",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "按文件格式识别的音乐、录音和其他音频文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "按文件格式识别的文字、表格、演示文稿、电子书和其他文档。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "压缩包与磁盘镜像",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "压缩归档、安装镜像和其他封装文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "开发项目与源代码",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "源代码、项目配置、构建描述和开发相关文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "数据库与数据文件",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "数据库、索引及结构化数据文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "字体",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "字体及字形资源文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "日志与诊断记录",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "程序运行日志、跟踪记录和诊断文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "其他用户文件",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "位于用户资料目录、但不属于上述格式的个人文件。",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "：一款本机已安装的",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": "占",
+   "funcs": [
+    "_clearable_note",
+    "_protected_note"
+   ]
+  },
+  {
+   "zh": "，其余为软件缓存",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "zh": "回收站",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "永久删除",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "（只清空目录内容，缓存根目录本身保留；以下为即将删除的完整路径）",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "微信",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "备份",
+   "funcs": [
+    "<module>"
+   ]
+  },
+  {
+   "zh": "：一款通过 ",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": " 本地安装清单识别的游戏。",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": "：由 ",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": " 发布的",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": "规则文件根节点必须是对象",
+   "funcs": [
+    "parse_rules_document"
+   ]
+  },
+  {
+   "zh": "规则文件缺少 rules 数组",
+   "funcs": [
+    "parse_rules_document"
+   ]
+  },
+  {
+   "zh": "规则文件中没有可用规则",
+   "funcs": [
+    "parse_rules_document"
+   ]
+  },
+  {
+   "zh": "已加载软件规则：%s（%d 条）",
+   "funcs": [
+    "load_software_rules"
+   ]
+  },
+  {
+   "zh": "未找到可用的 %s；所有目录都按“%s”处理且不可清理。",
+   "funcs": [
+    "load_software_rules"
+   ]
+  },
+  {
+   "zh": "（另有 ",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "zh": " 受保护内容未计入可清理量）",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "zh": "扫描失败",
+   "funcs": [
+    "_finish_scan_error",
+    "build_aggregate_view"
+   ]
+  },
+  {
+   "zh": "无匹配规则（目录不在任何软件规则内）",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "已识别但身份为受保护/禁止清理（不参与清理，非识别失败）",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "权限不足，目录无法读取",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "跳过符号链接/联接/重解析点（不跟随，避免重复计数）",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "未识别项统计：%s（占已统计 %.1f%%），分组目录 %d 处、含其下子目录 %d 个；占用最大：%s",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "当前系统不支持回收站 API",
+   "funcs": [
+    "send_to_recycle_bin"
+   ]
+  },
+  {
+   "zh": "操作被系统中止",
+   "funcs": [
+    "send_to_recycle_bin"
+   ]
+  },
+  {
+   "zh": "不是绝对路径",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "目标过于宽泛（盘符根或一级目录）",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "不是规则声明的可清理缓存根目录",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "命中保护模式",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "目录不存在、不可访问、受保护或包含重解析点",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "位于本次扫描范围之外",
+   "funcs": [
+    "is_safe_cleanup_root"
+   ]
+  },
+  {
+   "zh": "清理目标补充：软件规则 %s 声明的缓存目录另有 %d 处存在，已纳入本次清理",
+   "funcs": [
+    "expand_cleanup_targets"
+   ]
+  },
+  {
+   "zh": "清理目标忽略：软件规则 %s 有 %d 处声明在磁盘上不存在或不是可清理目录，未加入删除",
+   "funcs": [
+    "expand_cleanup_targets"
+   ]
+  },
+  {
+   "zh": "清理跳过｜软件=%s｜目录=%s｜原因=%s",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "本次共清理 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": " 个缓存目录、",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": " 个文件，合计 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "复核扫描没有返回结果",
+   "funcs": [
+    "rescan_snapshot"
+   ]
+  },
+  {
+   "zh": "正在核验清理计划…",
+   "funcs": [
+    "begin_cleanup"
+   ]
+  },
+  {
+   "zh": "确认清理缓存",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "\n\n已按原扫描范围重新统计全部结果。",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "正在清理并重新统计原扫描范围…",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "卸载程序已退出，正在重新统计…",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "正在采集本机安装记录…",
+   "funcs": [
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "扫描启动中……\n请保持程序运行。",
+   "funcs": [
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "未识别项：本次扫描没有未识别内容。\n\n",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "未识别项统计（默认受保护，不参与清理）：",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "占用最大的未识别目录：",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "未匹配原因：",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "大文件",
+   "funcs": [
+    "_build_ui",
+    "show_large_files"
+   ]
+  },
+  {
+   "zh": "按大小降序，展示 ≥100 MB 的最大 500 个文件；只提供查看与定位。",
+   "funcs": [
+    "show_large_files"
+   ]
+  },
+  {
+   "zh": "部分目录，大小可能不完整",
+   "funcs": [
+    "show_directory_usage"
+   ]
+  },
+  {
+   "zh": "含子目录",
+   "funcs": [
+    "show_directory_usage"
+   ]
+  },
+  {
+   "zh": "目录占用",
+   "funcs": [
+    "_build_ui",
+    "show_directory_usage"
+   ]
+  },
+  {
+   "zh": "未知目录统计",
+   "funcs": [
+    "show_unknown_summary"
+   ]
+  },
+  {
+   "zh": "磁盘分析报告_",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "一",
+   "funcs": [
+    "_has_cjk"
+   ]
+  },
+  {
+   "zh": "鿿",
+   "funcs": [
+    "_has_cjk"
+   ]
+  },
+  {
+   "zh": "该软件",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": "本地识别数据库模块不可用，按 JSON 规则识别。",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": " 条软件 / ",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": " 条路径，其中可清理 ",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": " 条）",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": "读取本地识别数据库失败，按 JSON 规则识别。",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": "已加载用户自定义规则：%s（%d 条）",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": "用户自定义规则不可用，已跳过。",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "zh": "本机安装记录模块不可用，按原规则识别。",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": "本机安装记录采集失败，按原规则识别。",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": "跨位置补扫路径计算失败",
+   "funcs": [
+    "supplement_scan_roots"
+   ]
+  },
+  {
+   "zh": "缓存",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "zh": "尚未匹配到可靠的软件身份；该部分保持只读并列入未识别汇总。",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": " 个文件",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "规则内声明的非缓存/只读路径内容（已归入对应软件，不参与清理）",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "规则冲突：命中缓存规则但同时命中 protect_patterns，已排除",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": " 次",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": " 项",
+   "funcs": [
+    "_cleanup_manifest",
+    "_execute_cleanup",
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "zh": "[无扩展名]",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "无",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "SHFileOperation 错误码 ",
+   "funcs": [
+    "send_to_recycle_bin"
+   ]
+  },
+  {
+   "zh": "跳过清理目标 %s：%s",
+   "funcs": [
+    "collect_cleanup_plan"
+   ]
+  },
+  {
+   "zh": "：复核未通过（",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "清理成功｜软件=%s｜方式=%s｜文件=%s",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "清理失败｜软件=%s｜文件=%s｜原因=%s",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "受保护跳过：",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "目录读取失败，已跳过：",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "，受保护跳过 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "[缓存根] ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "          待清理 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": " 个文件，约 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "[跳过] ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "选择要扫描的文件夹",
+   "funcs": [
+    "choose_folder"
+   ]
+  },
+  {
+   "zh": "｜可直接点“卸载所选软件”调用官方卸载程序。",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": "提示",
+   "funcs": [
+    "export_report",
+    "one_click_clean",
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "请先在下方表格中选择一个标记为“缓存可清理”的软件。",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "扫描仍在进行，请等扫描结束后再清理。",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "没有可清理的缓存目录。",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "未发现可安全清理的缓存",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "移入回收站的逻辑大小",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "已删除文件的逻辑大小",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "\n回收站仍占用磁盘空间，实际释放量以磁盘可用空间为准。",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "清理完成",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "复核完成（",
+   "funcs": [
+    "_refresh_after_cleanup"
+   ]
+  },
+  {
+   "zh": "）\n清理前：",
+   "funcs": [
+    "_refresh_after_cleanup"
+   ]
+  },
+  {
+   "zh": "\n清理后：",
+   "funcs": [
+    "_refresh_after_cleanup"
+   ]
+  },
+  {
+   "zh": "没有卸载命令",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "所选条目没有可用的卸载命令。\n\n它可能是系统组件、仅识别到数据目录的软件，或本机安装记录里缺少\nUninstallString。可以改成清理缓存，或到“设置 → 应用”里卸载。",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "扫描仍在进行，请等扫描结束后再卸载。",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "命令：",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "\n\n卸载会修改系统设置并可能删除该软件的全部数据，本工具无法撤销。\n建议先保存工作并关闭该软件。是否继续？",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "确认卸载",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "正在卸载 ",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "启动卸载程序｜软件=%s｜参数=%s｜工作目录=%s",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "zh": "卸载未完成",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "卸载程序已退出",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "日志不可用",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "zh": "本次运行未能建立日志文件。",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "zh": "无法扫描",
+   "funcs": [
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "未检测到可扫描的本地磁盘。",
+   "funcs": [
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "文件 0 · 目录 0 · 已统计 0 B",
+   "funcs": [
+    "_build_ui",
+    "_finish_scan_error",
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "当前路径：准备中…",
+   "funcs": [
+    "start_scan"
+   ]
+  },
+  {
+   "zh": "扫描进行中\n已扫描文件：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "\n已访问目录：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "\n已统计逻辑大小：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "\n运行时间：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": " 秒\n已记录异常/跳过类型：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "共 ",
+   "funcs": [
+    "_set_table_count",
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "，占已统计 ",
+   "funcs": [
+    "_finish_scan",
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": " 个文件；分组目录 ",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": " 处、其下子目录 ",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": " 个",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "逻辑大小",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "类型 / 状态",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "完整路径",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "路径详情",
+   "funcs": [
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": "请先扫描并选择一行。",
+   "funcs": [
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": "总占用 ",
+   "funcs": [
+    "_sync_selection",
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": " · 可清理 ",
+   "funcs": [
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": " · 受保护 ",
+   "funcs": [
+    "build_software_rows",
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": "请先完成或取消一次扫描。",
+   "funcs": [
+    "export_report",
+    "show_directory_usage",
+    "show_large_files"
+   ]
+  },
+  {
+   "zh": "双击展开目录，同层按大小降序；目录视图最多记录 50,000 个目录。",
+   "funcs": [
+    "show_directory_usage"
+   ]
+  },
+  {
+   "zh": "本次扫描没有未识别的目录或文件。",
+   "funcs": [
+    "show_unknown_summary"
+   ]
+  },
+  {
+   "zh": "扫描根目录无法读取：%s（%s）",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "无法读取扫描根目录：\n",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "未知错误",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "扫描根目录：—",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "扫描失败：",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "\n未统计到任何数据，因此不会生成报告。\n请确认该磁盘已连接且可访问，或改选其他磁盘后重试。\n详细信息已记录到应用日志。",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "zh": "导出 HTML 报告",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "导出成功",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "请稍候",
+   "funcs": [
+    "_on_close"
+   ]
+  },
+  {
+   "zh": "清理或卸载复核仍在进行，完成后可退出。",
+   "funcs": [
+    "_on_close"
+   ]
+  },
+  {
+   "zh": "应用启动失败",
+   "funcs": [
+    "main"
+   ]
+  },
+  {
+   "zh": "软件",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "zh": "规则文件不可用，跳过：%s",
+   "funcs": [
+    "load_software_rules"
+   ]
+  },
+  {
+   "zh": " + 本机安装记录（",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": " 个软件 / ",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": " 处位置）",
+   "funcs": [
+    "_finish_scan",
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": "本机安装记录（",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": " 个软件）",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": "其他位置（本次未扫描）",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": "；另有 ",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": " 处位置本次未计入（跨位置补扫后可见）",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": "内容",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": " 个文件 · 全部受保护；内容分类仅用于空间分析，不参与清理。",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": "已完成",
+   "funcs": [
+    "build_aggregate_view"
+   ]
+  },
+  {
+   "zh": "已取消（部分结果）",
+   "funcs": [
+    "build_aggregate_view"
+   ]
+  },
+  {
+   "zh": "跳过重解析点",
+   "funcs": [
+    "build_unknown_summary",
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "路径复核未通过（保护、缺失或重解析点），已跳过：",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "          [保留] ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "          [读取失败，跳过] ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "请先扫描，然后在下方表格中选择一个“缓存可清理”的软件。",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": "：未发现可安全清理的缓存。\n\n未通过安全复核的路径：\n",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "再次确认永久删除",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "你选择了“直接永久删除”。\n\n这些文件不会进入回收站，删除后无法恢复。\n\n确定继续吗？",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "软件：",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "\n已处理：",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": " 个文件\n",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "\n跳过：",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": " 项；失败：",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "\n\n失败明细：\n",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "zh": "发布者：",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "版本：",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "安装目录：",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "将调用该软件自带的卸载程序：\n\n软件：",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "zh": "卸载命令为空",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "zh": "卸载程序启动失败｜软件=%s",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "zh": "卸载未完成，请完成后重新扫描",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "退出码：",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "。结果已重新扫描。\n退出不代表卸载成功，请核实软件状态。",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "zh": "打开日志失败",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "zh": "无法打开日志",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "zh": "扫描线程发生未处理异常",
+   "funcs": [
+    "_worker_main"
+   ]
+  },
+  {
+   "zh": "正在安全停止扫描……",
+   "funcs": [
+    "stop_scan"
+   ]
+  },
+  {
+   "zh": "正在扫描……",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "当前路径：",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "文件 ",
+   "funcs": [
+    "_finish_scan",
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": " · 目录 ",
+   "funcs": [
+    "_finish_scan",
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": " · 已统计 ",
+   "funcs": [
+    "_finish_scan",
+    "_update_progress"
+   ]
+  },
+  {
+   "zh": "扫描完成",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "扫描已取消（部分结果可导出）",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "扫描根目录：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "未记录到扫描异常。",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 文件）",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "高频未识别目录名：",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "zh": "就绪 · 所有分析均在本机完成",
+   "funcs": [
+    "_build_ui",
+    "_set_headline"
+   ]
+  },
+  {
+   "zh": "已识别 ",
+   "funcs": [
+    "_set_headline"
+   ]
+  },
+  {
+   "zh": " 项  ·  可清理 ",
+   "funcs": [
+    "_set_headline"
+   ]
+  },
+  {
+   "zh": "  ·  未识别 ",
+   "funcs": [
+    "_set_headline"
+   ]
+  },
+  {
+   "zh": "目录",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "条目",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "未扫描，不计入",
+   "funcs": [
+    "show_selected_paths"
+   ]
+  },
+  {
+   "zh": "本次超过上限，下列目录大小不完整；全局扫描总计不受影响。",
+   "funcs": [
+    "show_directory_usage"
+   ]
+  },
+  {
+   "zh": "报告已保存：\n",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "\n\n是否立即在浏览器中打开？",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "导出 HTML 报告失败",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "导出失败",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "退出程序",
+   "funcs": [
+    "_on_close"
+   ]
+  },
+  {
+   "zh": "扫描仍在进行。停止扫描并退出吗？",
+   "funcs": [
+    "_on_close"
+   ]
+  },
+  {
+   "zh": "启动失败",
+   "funcs": [
+    "main"
+   ]
+  },
+  {
+   "zh": "本机足迹未写入数据库，仅在本轮扫描中生效。",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "zh": "可清理 ",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "zh": "跳过符号链接",
+   "funcs": [
+    "build_unknown_summary",
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "扫描根是符号链接或重解析点",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "未预期异常:",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "zh": "目录保留（非空或不可删）：",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "zh": "已选择：",
+   "funcs": [
+    "_select_software",
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "｜命中 ",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": " 处缓存根目录，可清理 ",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": "｜清理前会再次弹窗确认。",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": "｜该项受保护或为未知目录，不可清理",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "zh": "后台操作失败",
+   "funcs": [
+    "_submit_job"
+   ]
+  },
+  {
+   "zh": "｜未发现可安全清理的缓存。",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "zh": "仅清理规则标记的缓存，不会删除软件本体或用户配置；受保护路径将跳过。\n下列缓存目录的内容会被清空，目录本身保留：",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "移入回收站（推荐，可从回收站还原）",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "直接永久删除（不可还原，需再次确认）",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "取消（不删除任何文件）",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "开始清理",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "等待超过 ",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "zh": " 分钟，卸载程序可能仍在运行，请手动完成后再重新扫描。",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "zh": "日志路径：\n",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "zh": "（另补扫同一软件的其他 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "扫描状态：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n扫描根目录：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n文件总数：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n目录总数：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n逻辑大小：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n耗时：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 秒\n大文件（≥100 MB）：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 个，其中列出最大的 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 个\n软件缓存规则：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "\n归集后软件/内容条目：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 条，共 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "（其中可清理 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 条 / ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "）\n未识别项：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 个文件、",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " 处目录（默认受保护）\n账目校验：可清理 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " + 受保护 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": " + 未识别 ",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "）\n异常/跳过总次数：",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "异常摘要：\n",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "无法定位",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "复制路径",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "在资源管理器中定位",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "关闭",
+   "funcs": [
+    "_path_view",
+    "_toggle_summary",
+    "show_unknown_summary"
+   ]
+  },
+  {
+   "zh": "未识别目录 / 文件统计",
+   "funcs": [
+    "show_unknown_summary"
+   ]
+  },
+  {
+   "zh": "这些内容没有命中任何软件规则，无法归集到某个软件名下。\n它们默认受保护、不会被清理；如果需要识别，请按下面的目录补充规则。",
+   "funcs": [
+    "show_unknown_summary"
+   ]
+  },
+  {
+   "zh": "HTML 报告",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "无法打开浏览器",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "无法写入报告：",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "程序启动失败。请查看日志文件：\n",
+   "funcs": [
+    "main"
+   ]
+  },
+  {
+   "zh": "          …（清单过长，剩余 ",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": " 个文件未逐条列出，但同样会按此规则清理）",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "zh": "将清理：",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "zh": "加载…",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "路径不可用",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "该路径已不存在，或是包含通配符的规则。请重新扫描确认。",
+   "funcs": [
+    "_path_view"
+   ]
+  },
+  {
+   "zh": "报告已保存，但无法自动打开浏览器：\n",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "\n\n请手动打开该文件。",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "zh": "操作失败",
+   "funcs": [
+    "_poll_queue"
+   ]
+  },
+  {
+   "zh": "完成",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "已取消",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "未找到规则文件，已启用兜底保护模式",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "与已统计大小一致",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "与已统计大小不一致",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "zh": "操作失败，结果可能已过期，请重新扫描",
+   "funcs": [
+    "_poll_queue"
+   ]
+  },
+  {
+   "zh": "设置",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "导出报告",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "选择文件夹",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "停止",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "浅色",
+   "funcs": [
+    "_build_ui",
+    "_set_theme"
+   ]
+  },
+  {
+   "zh": "打开日志",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "未识别详情",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "查看路径",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "清理缓存",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "卸载…",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "扫描摘要",
+   "funcs": [
+    "_build_ui",
+    "_toggle_summary"
+   ]
+  },
+  {
+   "zh": "选择磁盘或文件夹后点击开始扫描。\n扫描只读，清理与卸载需要单独确认。",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": " · 点击表头排序",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "zh": "全部",
+   "funcs": [
+    "_apply_filter",
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "开始扫描",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "补扫软件其他位置（可能跨盘）",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "准备就绪",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "选择磁盘或文件夹，开始查看空间占用",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "软件 / 目录",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "总占用",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "可清理",
+   "funcs": [
+    "_apply_filter",
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "说明",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "还没有扫描结果\n选择一个位置，点击「开始扫描」",
+   "funcs": [
+    "_build_ui",
+    "_fill_table"
+   ]
+  },
+  {
+   "zh": "共 0 条",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "选择一项查看详情",
+   "funcs": [
+    "_build_ui",
+    "_sync_selection"
+   ]
+  },
+  {
+   "zh": "扫描不会修改文件",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": " 条",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "zh": "显示 ",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "zh": " / 共 ",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "zh": " · 已填充 ",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "zh": "跟随系统",
+   "funcs": [
+    "_build_ui",
+    "_set_theme"
+   ]
+  },
+  {
+   "zh": "深色",
+   "funcs": [
+    "_build_ui",
+    "_set_theme"
+   ]
+  },
+  {
+   "zh": "受保护",
+   "funcs": [
+    "_apply_filter",
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "未识别",
+   "funcs": [
+    "_apply_filter",
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "双击一行查看完整路径 · 清理前需确认",
+   "funcs": [
+    "_sync_selection"
+   ]
+  },
+  {
+   "zh": "   ·   可清理 ",
+   "funcs": [
+    "_sync_selection"
+   ]
+  },
+  {
+   "zh": "   ·   受保护 ",
+   "funcs": [
+    "_sync_selection"
+   ]
+  },
+  {
+   "zh": "磁盘空间",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "本地扫描  /  离线分析",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "软件与内容占用",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "搜索",
+   "funcs": [
+    "_build_ui"
+   ]
+  },
+  {
+   "zh": "没有匹配的结果\n试试其他关键词或筛选条件",
+   "funcs": [
+    "_fill_table"
+   ]
+  }
+ ],
+ "fstring": [
+  {
+   "src": "f'{name}：一款本机已安装的{category}。'",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "src": "f\"{top_entry['label'] or '缓存'}占{format_size(top_size)}\"",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "src": "f'{name}：一款通过 {platform} 本地安装清单识别的游戏。'",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "src": "f'{name}：由 {publisher} 发布的{category}。'",
+   "funcs": [
+    "software_description"
+   ]
+  },
+  {
+   "src": "f'（另有 {format_size(blocked_bytes)} 受保护内容未计入可清理量）'",
+   "funcs": [
+    "_clearable_note"
+   ]
+  },
+  {
+   "src": "f'本次共清理 {len(plans)} 个缓存目录、{total_files:,} 个文件，合计 {format_size(total_bytes)}。'",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"磁盘分析报告_{datetime.now().strftime('%Y%m%d_%H%M%S')}.html\"",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "src": "f\"{software_db.DB_FILENAME}（{info.get('software', 0)} 条软件 / {info.get('paths', 0)} 条路径，其中可清理 {info.get('cache', 0)} 条）\"",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "src": "f'{software_db.USER_RULES_FILENAME}（{len(user_rules)} 条）'",
+   "funcs": [
+    "_load_recognition_sources"
+   ]
+  },
+  {
+   "src": "f'{label}占{format_size(top_size)}'",
+   "funcs": [
+    "_protected_note"
+   ]
+  },
+  {
+   "src": "f'{format_size(unknown_bytes)} / {file_count:,} 个文件'",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "src": "f'{denied:,} 次'",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "src": "f'{skipped:,} 项'",
+   "funcs": [
+    "build_unknown_summary"
+   ]
+  },
+  {
+   "src": "f'SHFileOperation 错误码 {code}'",
+   "funcs": [
+    "send_to_recycle_bin"
+   ]
+  },
+  {
+   "src": "f\"{plan['root']}：复核未通过（{reason}）\"",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "src": "f'受保护跳过：{path}'",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "src": "f'目录读取失败，已跳过：{path}（{reason}）'",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "src": "f\"，受保护跳过 {len(plan['blocked'])} 项\"",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"[缓存根] {plan['root']}\"",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"          待清理 {len(plan['files']):,} 个文件，约 {format_size(plan['bytes'])}{extra}\"",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f'[跳过] {path}（{reason}）'",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"复核完成（{mode}）\\n清理前：{format_size(row['bytes'])}\\n清理后：{format_size(remaining)}\"",
+   "funcs": [
+    "_refresh_after_cleanup"
+   ]
+  },
+  {
+   "src": "f'命令：{command}\\n\\n卸载会修改系统设置并可能删除该软件的全部数据，本工具无法撤销。\\n建议先保存工作并关闭该软件。是否继续？'",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f\"正在卸载 {row['name']}…\"",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f\"扫描进行中\\n已扫描文件：{data.get('files', 0):,}\\n已访问目录：{data.get('dirs', 0):,}\\n已统计逻辑大小：{format_size(data.get('total_bytes', 0))}\\n运行时间：{data.get('elapsed', 0):.1f} 秒\\n已记录异常/跳过类型：{len(errors)}\"",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "src": "f\"共 {format_size(unknown['bytes'])}，占已统计 {unknown.get('share', 0) * 100:.1f}%，{unknown.get('files', 0):,} 个文件；分组目录 {unknown.get('top_dirs', 0):,} 处、其下子目录 {unknown.get('dirs', 0):,} 个\"",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "src": "f\"总占用 {format_size(row['bytes'])} · 可清理 {format_size(cache)} · 受保护 {format_size(row['bytes'] - cache)}。\\n{row.get('note', '')}\"",
+   "funcs": [
+    "show_selected_paths"
+   ]
+  },
+  {
+   "src": "f\"无法读取扫描根目录：\\n{event.get('root', '')}\\n\\n{event.get('error', '未知错误')}\"",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "src": "f'扫描失败：{detail}\\n未统计到任何数据，因此不会生成报告。\\n请确认该磁盘已连接且可访问，或改选其他磁盘后重试。\\n详细信息已记录到应用日志。'",
+   "funcs": [
+    "_finish_scan_error"
+   ]
+  },
+  {
+   "src": "f\"{rules.source} + 本机安装记录（{count} 个软件 / {manifest['summary'].get('paths', 0)} 处位置）\"",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "src": "f'本机安装记录（{count} 个软件）'",
+   "funcs": [
+    "augment_software_rules"
+   ]
+  },
+  {
+   "src": "f'；另有 {len(other_locations)} 处位置本次未计入（跨位置补扫后可见）'",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "src": "f'{name}内容'",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "src": "f'{file_count:,} 个文件 · 全部受保护；内容分类仅用于空间分析，不参与清理。'",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "src": "f'路径复核未通过（保护、缺失或重解析点），已跳过：{path}'",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "src": "f'          [保留] {path}'",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f'          [读取失败，跳过] {path}（{reason}）'",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"{row['name']}：未发现可安全清理的缓存。\\n\\n未通过安全复核的路径：\\n{detail}\"",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "src": "f\"软件：{row['name']}\\n已处理：{removed} 个文件\\n{label}：{format_size(moved)}\\n跳过：{len(skipped)} 项；失败：{len(failed)} 项\"",
+   "funcs": [
+    "_execute_cleanup"
+   ]
+  },
+  {
+   "src": "f\"发布者：{entity['publisher']}\"",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f\"版本：{entity['version']}\"",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f\"安装目录：{entity['install_location']}\"",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f\"将调用该软件自带的卸载程序：\\n\\n软件：{row['name']}\\n\"",
+   "funcs": [
+    "uninstall_selected"
+   ]
+  },
+  {
+   "src": "f'退出码：{code}。结果已重新扫描。\\n退出不代表卸载成功，请核实软件状态。'",
+   "funcs": [
+    "_after_uninstall"
+   ]
+  },
+  {
+   "src": "f\"当前路径：{data.get('current', '—')}\"",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "src": "f\"文件 {data.get('files', 0):,} · 目录 {data.get('dirs', 0):,} · 已统计 {format_size(data.get('total_bytes', 0))}\"",
+   "funcs": [
+    "_update_progress"
+   ]
+  },
+  {
+   "src": "f\"扫描根目录：{result['root']}\"",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "src": "f\"文件 {result['files']:,} · 目录 {result['dirs']:,} · 已统计 {format_size(result['total_bytes'])}\"",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "src": "f\"• {format_size(item['bytes'])}（{item['files']:,} 文件）{item['path']}\"",
+   "funcs": [
+    "_unknown_summary_text"
+   ]
+  },
+  {
+   "src": "f\"已识别 {view['known_count']:,} 项  ·  可清理 {format_size(view['clearable_bytes'])}  ·  未识别 {format_size(view['unknown_bytes'])}\"",
+   "funcs": [
+    "_set_headline"
+   ]
+  },
+  {
+   "src": "f'报告已保存：\\n{target}\\n\\n是否立即在浏览器中打开？'",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "src": "f'可清理 {format_size(cache_bytes if clearable else 0)} · 受保护 {format_size(total - (cache_bytes if clearable else 0))}；'",
+   "funcs": [
+    "build_software_rows"
+   ]
+  },
+  {
+   "src": "f'未预期异常:{type(exc).__name__}'",
+   "funcs": [
+    "scandir_walk_multi"
+   ]
+  },
+  {
+   "src": "f'目录保留（非空或不可删）：{path}（{type(exc).__name__}）'",
+   "funcs": [
+    "clean_cache_root"
+   ]
+  },
+  {
+   "src": "f\"已选择：{row['name']}｜命中 {len(row['roots'])} 处缓存根目录，可清理 {format_size(row.get('cache_bytes', row['bytes']))}｜清理前会再次弹窗确认。\"",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "src": "f\"已选择：{row['name']}｜该项受保护或为未知目录，不可清理{extra}\"",
+   "funcs": [
+    "_select_software"
+   ]
+  },
+  {
+   "src": "f\"已选择：{row['name']}｜未发现可安全清理的缓存。\"",
+   "funcs": [
+    "one_click_clean"
+   ]
+  },
+  {
+   "src": "f'等待超过 {UNINSTALL_TIMEOUT_SECONDS // 60} 分钟，卸载程序可能仍在运行，请手动完成后再重新扫描。'",
+   "funcs": [
+    "_run_uninstall"
+   ]
+  },
+  {
+   "src": "f'日志路径：\\n{path}\\n\\n{type(exc).__name__}: {exc}'",
+   "funcs": [
+    "open_log"
+   ]
+  },
+  {
+   "src": "f\"扫描根目录：{result['root']}（另补扫同一软件的其他 {len(result['extra_roots'])} 处位置）\"",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "src": "f\"扫描状态：{('完成' if result['type'] == 'finished' else '已取消')}\\n扫描根目录：{result['root']}\\n文件总数：{result['files']:,}\\n目录总数：{result['dirs']:,}\\n逻辑大小：{format_size(result['total_bytes'])}\\n耗时：{result['elapsed']:.1f} 秒\\n大文件（≥100 MB）：{result.get('large_files', len(result.get('top_files', []))):,} 个，其中列出最大的 {len(result.get('top_files', [])):,} 个\\n软件缓存规则：{result.get('rules_source') or '未找到规则文件，已启用兜底保护模式'}\\n归集后软件/内容条目：{view['known_count']:,} 条，共 {format_size(view['known_bytes'])}（其中可清理 {view['clearable_count']:,} 条 / {format_size(view['clearable_bytes'])}）\\n未识别项：{format_size(view['unknown_bytes'])}，占已统计 {unknown.get('share', 0) * 100:.1f}%，{unknown.get('files', 0):,} 个文件、{unknown.get('top_dirs', 0):,} 处目录（默认受保护）\\n账目校验：可清理 {format_size(view['clearable_bytes'])} + 受保护 {format_size(view['blocked_bytes'])} + 未识别 {format_size(view['unknown_bytes'])} = {format_size(view['accounted_bytes'])}（{('与已统计大小一致' if view['accounted_bytes'] == view['total_bytes'] else '与已统计大小不一致')}）\\n异常/跳过总次数：{error_count:,}\\n\\n\"",
+   "funcs": [
+    "_finish_scan"
+   ]
+  },
+  {
+   "src": "f'无法写入报告：{type(exc).__name__}: {exc}'",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "src": "f'程序启动失败。请查看日志文件：\\n{log_path}'",
+   "funcs": [
+    "main"
+   ]
+  },
+  {
+   "src": "f'          …（清单过长，剩余 {total_files - shown:,} 个文件未逐条列出，但同样会按此规则清理）'",
+   "funcs": [
+    "_cleanup_manifest"
+   ]
+  },
+  {
+   "src": "f\"将清理：{row['name']}\"",
+   "funcs": [
+    "_show_cleanup_dialog"
+   ]
+  },
+  {
+   "src": "f'报告已保存，但无法自动打开浏览器：\\n{target}\\n\\n请手动打开该文件。'",
+   "funcs": [
+    "export_report"
+   ]
+  },
+  {
+   "src": "f'共 {count:,} 条'",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "src": "f'显示 {total:,} / 共 {count:,} 条'",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "src": "f' · 已填充 {shown:,}'",
+   "funcs": [
+    "_set_table_count"
+   ]
+  },
+  {
+   "src": "f\"总占用 {self.format_bytes(row['bytes'])}   ·   可清理 {self.format_bytes(cache)}   ·   受保护 {self.format_bytes(row['bytes'] - cache)}\"",
+   "funcs": [
+    "_sync_selection"
+   ]
+  }
+ ],
+ "report_strings_skipped": 64
+}
