@@ -7,7 +7,7 @@ This one answers the question that actually matters first: **“whose files are 
 
 ![Main window](docs/screenshot-en.png)
 
-*Screenshot uses demo data; names, descriptions and safety states come from the real program.*
+*English edition, real scan of drive C:.*
 
 ## Download and run (Windows 10/11 x64)
 
