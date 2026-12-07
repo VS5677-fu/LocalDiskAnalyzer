@@ -22,7 +22,7 @@ instead of pointing a “clean everything” button at a list of `AppData\Local\
 
 ## Download and unzip
 
-Recommended: `LocalDiskAnalyzer-en-v1.5.0-win64.zip`. After unzipping you get:
+Recommended: `LocalDiskAnalyzer-en-v1.6.0-win64.zip`. After unzipping you get:
 
 ```
 LocalDiskAnalyzer-en.exe   the application

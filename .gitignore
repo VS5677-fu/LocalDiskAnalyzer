@@ -21,5 +21,8 @@ user_rules.json
 # 手工备份
 *.bak-*
 
+# 英文版构建产物（由 tools/build_en.py 生成）
+tools/en_build/
+
 # 打包好的分发包（上传到 Release，不入库）
 release/

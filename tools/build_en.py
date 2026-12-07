@@ -20,7 +20,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.dirname(HERE)          # repository root
 OUT = os.path.join(HERE, "en_build")   # generated, safe to delete
-VERSION = "1.5.0"
+VERSION = "1.6.0"
 
 sys.path.insert(0, HERE)
 from en_map import PLAIN, SKIP_FUNCS, KEEP_VERBATIM          # noqa: E402

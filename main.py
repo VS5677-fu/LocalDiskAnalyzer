@@ -25,10 +25,10 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
 import customtkinter as ctk
-from analyzer_ui import AnalyzerUiMixin
+from analyzer_ui import AnalyzerUiMixin, C
 
 APP_NAME = "本地磁盘分析工具"
-APP_VERSION = "1.5.0"
+APP_VERSION = "1.6.0"
 LARGE_FILE_BYTES = 100 * 1024 * 1024
 REPORT_TOP_N = 500
 UI_POLL_MS = 200
@@ -2221,7 +2221,7 @@ class DiskAnalyzerApp(AnalyzerUiMixin, ctk.CTk):
                 self._sync_selection(None)
             return
         for cell in self.sw_row_widgets.get(key, []):
-            cell.configure(fg_color=("#DCE9FF", "#22314A"))
+            cell.configure(fg_color=C("soft"))
         # 选中行本身用于“卸载所选软件”：受保护条目也可以卸载，只是不能清缓存。
         self.selected_software = row
         if hasattr(self, "uninstall_btn"):
@@ -2351,9 +2351,13 @@ class DiskAnalyzerApp(AnalyzerUiMixin, ctk.CTk):
             dialog.destroy()
 
         ctk.CTkButton(buttons, text="取消（不删除任何文件）", command=cancel, width=190,
-                      fg_color="#6B7280", hover_color="#565E6B").pack(side="left", padx=4)
+                      height=34, corner_radius=9, fg_color=C("panel"), hover_color=C("soft"),
+                      border_width=1, border_color=C("input_border"),
+                      text_color=C("muted")).pack(side="left", padx=4)
         ctk.CTkButton(buttons, text="开始清理", command=confirm, width=140,
-                      fg_color="#1F6F43", hover_color="#185634").pack(side="right", padx=4)
+                      height=34, corner_radius=9, fg_color=C("accent"),
+                      hover_color=C("accent_hover"), text_color=C("accent_text"),
+                      font=ctk.CTkFont(size=13, weight="bold")).pack(side="right", padx=4)
         dialog.protocol("WM_DELETE_WINDOW", cancel)
         dialog.grab_set()
         self.wait_window(dialog)
@@ -2512,6 +2516,8 @@ class DiskAnalyzerApp(AnalyzerUiMixin, ctk.CTk):
         self._set_headline(None)
         self.unknown_btn.configure(state="disabled")
         self._set_busy(True, "正在采集本机安装记录…")
+        if hasattr(self, "_status_dot"):
+            self._status_dot("busy")
         include_related = self.include_related.get()
         # Clear the previous scan's numbers, otherwise the new scan's header sits
         # above the old scan's totals until the first progress event arrives.
@@ -2587,6 +2593,8 @@ class DiskAnalyzerApp(AnalyzerUiMixin, ctk.CTk):
         # scanning text over the "stopping" state.
         if not self.stopping:
             self.status_label.configure(text="正在扫描……")
+            if hasattr(self, "_status_dot"):
+                self._status_dot("busy")
         self.path_label.configure(text=f"当前路径：{data.get('current', '—')}")
         self.count_label.configure(
             text=f"文件 {data.get('files',0):,} · 目录 {data.get('dirs',0):,} · 已统计 {format_size(data.get('total_bytes',0))}"
@@ -2621,6 +2629,8 @@ class DiskAnalyzerApp(AnalyzerUiMixin, ctk.CTk):
         self.stop_btn.configure(state="disabled")
         self.report_btn.configure(state="normal")
         self.status_label.configure(text="扫描完成" if result["type"] == "finished" else "扫描已取消（部分结果可导出）")
+        if hasattr(self, "_status_dot"):
+            self._status_dot("ok" if result["type"] == "finished" else "idle")
         self.path_label.configure(text=f"扫描根目录：{result['root']}")
         if result.get("extra_roots"):
             self.path_label.configure(

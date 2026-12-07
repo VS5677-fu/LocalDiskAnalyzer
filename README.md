@@ -17,8 +17,8 @@ Two editions, same engine — pick your language:
 
 | Edition | File | Interface |
 | --- | --- | --- |
-| English | `LocalDiskAnalyzer-en-v1.5.0-win64.zip` | Fully English UI and report |
-| 中文 | `LocalDiskAnalyzer-v1.5.0-win64.zip` | Fully Chinese UI and report |
+| English | `LocalDiskAnalyzer-en-v1.6.0-win64.zip` | Fully English UI and report |
+| 中文 | `LocalDiskAnalyzer-v1.6.0-win64.zip` | Fully Chinese UI and report |
 
 Both are portable: unzip, run the `.exe`, approve the UAC prompt. **No Python, no runtime, no installer.**
 Single-file builds are attached too, if you only want the executable.
